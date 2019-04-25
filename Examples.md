@@ -1,0 +1,1 @@
+https://datascience.stackexchange.com/questions/11730/how-to-scrape-a-website-with-a-searchbar ---> this a get an dpost plus beautiful soup
